@@ -14,7 +14,7 @@ tags:
 
 Source repos config files: **/etc/apt/sources.list**
 
-````
+````text
 # versionCodeName examples: jammy jammy-security (for security updates only)
 # packageGroup example: main
 deb http://source/ versionCodeName packageGroup

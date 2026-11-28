@@ -121,7 +121,7 @@ tags:
 
 # Configuration
 
-````
+````bash
 # Set predix shortcut
 set -g prefix ^B
 

@@ -35,7 +35,7 @@ An Amazon ARN is the way AWS generate a unique identifier for all resources in t
 
 The format is:
 
-````
+````text
 arn:aws:<service>:<region>:<account_id>:<resource_type>/<resource_name>
 ````
 
