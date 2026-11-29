@@ -8,7 +8,7 @@ pagination:
 
 params:
   # Custom variables
-  acronym: KDN
+  sidebarTitle: "Kaldei's" # first line of the sidebar block, above the topic
   topic: DevOps
   color: "SpringGreen"
   subtitle: "Personal DevOps cheat sheets, not necessarily up to date."
