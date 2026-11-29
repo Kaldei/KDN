@@ -10,6 +10,7 @@ params:
   # Custom variables
   sidebarTitle: "Kaldei's" # first line of the sidebar block, above the topic
   topic: DevOps
+  mainSiteIcon: person # icon of the link to kaldei.xyz in the sidebar (see theme _partials/icon.html)
   color: "SpringGreen"
   subtitle: "Personal DevOps cheat sheets, not necessarily up to date."
 
