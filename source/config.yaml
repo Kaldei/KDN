@@ -11,6 +11,7 @@ params:
   acronym: KDN
   topic: DevOps
   color: "SpringGreen"
+  subtitle: "Personal DevOps cheat sheets, not necessarily up to date."
 
   # Parameters
   # env: production # to enable google analytics, opengraph, twitter-cards and schema.
@@ -67,10 +68,6 @@ menu:
       weight: 7
       identifier: search
       url: /search/
-    - name: About
-      weight: 8
-      identifier: about
-      url: /about/
 
 # Hugo >= 0.150 blocks .html files in content/ by default (_index.html, about.html, ...)
 security:
