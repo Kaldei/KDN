@@ -14,6 +14,6 @@ My notes are more or less updated, and most likely contain mistakes or things th
 
 ---
 ## Get Started
-1. Go to [https://devops.kaldei.xyz](https://devops.kaldei.xyz)
+1. Go to [https://devops.kaldei.com](https://devops.kaldei.com)
 2. Enjoy!
 
